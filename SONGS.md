@@ -1,10 +1,12 @@
 # Rock am Ring 2027 – the songs to know
 
-4–6 June 2027, Nürburgring · 73 bands · 376 songs · as of 5 December 2026
+4–6 June 2027, Nürburgring · 73 bands · 376 hits + 91 fan favourites · as of 5 December 2026
 
 Tap a song to open it in Spotify (works with a free account). To get all of them into one playlist at once, see [the README](README.md#turn-the-list-into-a-spotify-playlist).
 
 Songs are listed best-known first. For the smaller and newer bands the order is approximate.
+
+**🤘 Fan favourites** are songs for die-hard fans: album tracks, old songs and live staples that are not among the band's most-streamed songs, but that the crowd will know when they play them. Newer bands have no fan favourites yet, because their catalogue is still small.
 
 ## Headliners
 
@@ -21,6 +23,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 9. [The Rock Show](https://open.spotify.com/search/blink-182%20The%20Rock%20Show)
 10. [Josie](https://open.spotify.com/search/blink-182%20Josie)
 
+🤘 Fan favourites: [Carousel](https://open.spotify.com/search/blink-182%20Carousel) · [Dumpweed](https://open.spotify.com/search/blink-182%20Dumpweed) · [Going Away to College](https://open.spotify.com/search/blink-182%20Going%20Away%20to%20College) · [Stockholm Syndrome](https://open.spotify.com/search/blink-182%20Stockholm%20Syndrome) · [Reckless Abandon](https://open.spotify.com/search/blink-182%20Reckless%20Abandon)
+
 ### Die Toten Hosen
 
 1. [Tage wie diese](https://open.spotify.com/search/Die%20Toten%20Hosen%20Tage%20wie%20diese)
@@ -33,6 +37,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 8. [Paradies](https://open.spotify.com/search/Die%20Toten%20Hosen%20Paradies)
 9. [Wünsch dir was](https://open.spotify.com/search/Die%20Toten%20Hosen%20W%C3%BCnsch%20dir%20was)
 10. [Laune der Natur](https://open.spotify.com/search/Die%20Toten%20Hosen%20Laune%20der%20Natur)
+
+🤘 Fan favourites: [Opel-Gang](https://open.spotify.com/search/Die%20Toten%20Hosen%20Opel-Gang) · [Nur zu Besuch](https://open.spotify.com/search/Die%20Toten%20Hosen%20Nur%20zu%20Besuch) · [Liebeslied](https://open.spotify.com/search/Die%20Toten%20Hosen%20Liebeslied) · [Wort zum Sonntag](https://open.spotify.com/search/Die%20Toten%20Hosen%20Wort%20zum%20Sonntag) · [Alles wird vorübergehen](https://open.spotify.com/search/Die%20Toten%20Hosen%20Alles%20wird%20vor%C3%BCbergehen)
 
 ### Bring Me The Horizon
 
@@ -47,6 +53,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 9. [Teardrops](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Teardrops)
 10. [Happy Song](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Happy%20Song)
 
+🤘 Fan favourites: [Pray for Plagues](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Pray%20for%20Plagues) · [Chelsea Smile](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Chelsea%20Smile) · [It Never Ends](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20It%20Never%20Ends) · [Blessed with a Curse](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Blessed%20with%20a%20Curse) · [And the Snakes Start to Sing](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20And%20the%20Snakes%20Start%20to%20Sing)
+
 ## First wave (15 Sep 2026)
 
 ### Faith No More – *festival-exclusive reunion show*
@@ -58,6 +66,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [From Out of Nowhere](https://open.spotify.com/search/Faith%20No%20More%20From%20Out%20of%20Nowhere)
 6. [We Care a Lot](https://open.spotify.com/search/Faith%20No%20More%20We%20Care%20a%20Lot)
 
+🤘 Fan favourites: [Land of Sunshine](https://open.spotify.com/search/Faith%20No%20More%20Land%20of%20Sunshine) · [Everything's Ruined](https://open.spotify.com/search/Faith%20No%20More%20Everything%27s%20Ruined) · [Just a Man](https://open.spotify.com/search/Faith%20No%20More%20Just%20a%20Man)
+
 ### Parkway Drive
 
 1. [Wild Eyes](https://open.spotify.com/search/Parkway%20Drive%20Wild%20Eyes)
@@ -66,6 +76,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Carrion](https://open.spotify.com/search/Parkway%20Drive%20Carrion)
 5. [Crushed](https://open.spotify.com/search/Parkway%20Drive%20Crushed)
 6. [Idols and Anchors](https://open.spotify.com/search/Parkway%20Drive%20Idols%20and%20Anchors)
+
+🤘 Fan favourites: [Romance Is Dead](https://open.spotify.com/search/Parkway%20Drive%20Romance%20Is%20Dead) · [Boneyards](https://open.spotify.com/search/Parkway%20Drive%20Boneyards) · [Home Is for the Heartless](https://open.spotify.com/search/Parkway%20Drive%20Home%20Is%20for%20the%20Heartless)
 
 ### Evanescence
 
@@ -76,6 +88,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Lithium](https://open.spotify.com/search/Evanescence%20Lithium)
 6. [Everybody's Fool](https://open.spotify.com/search/Evanescence%20Everybody%27s%20Fool)
 
+🤘 Fan favourites: [Haunted](https://open.spotify.com/search/Evanescence%20Haunted) · [Tourniquet](https://open.spotify.com/search/Evanescence%20Tourniquet) · [Lacrymosa](https://open.spotify.com/search/Evanescence%20Lacrymosa)
+
 ### Billy Talent
 
 1. [Red Flag](https://open.spotify.com/search/Billy%20Talent%20Red%20Flag)
@@ -84,6 +98,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Try Honesty](https://open.spotify.com/search/Billy%20Talent%20Try%20Honesty)
 5. [Devil in a Midnight Mass](https://open.spotify.com/search/Billy%20Talent%20Devil%20in%20a%20Midnight%20Mass)
 6. [Surprise Surprise](https://open.spotify.com/search/Billy%20Talent%20Surprise%20Surprise)
+
+🤘 Fan favourites: [This Is How It Goes](https://open.spotify.com/search/Billy%20Talent%20This%20Is%20How%20It%20Goes) · [Nothing to Lose](https://open.spotify.com/search/Billy%20Talent%20Nothing%20to%20Lose) · [The Ex](https://open.spotify.com/search/Billy%20Talent%20The%20Ex)
 
 ### Turnstile
 
@@ -94,6 +110,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Never Enough](https://open.spotify.com/search/Turnstile%20Never%20Enough)
 6. [Real Thing](https://open.spotify.com/search/Turnstile%20Real%20Thing)
 
+🤘 Fan favourites: [T.L.C. (Turnstile Love Connection)](https://open.spotify.com/search/Turnstile%20T.L.C.%20%28Turnstile%20Love%20Connection%29) · [Drop](https://open.spotify.com/search/Turnstile%20Drop) · [Gravity](https://open.spotify.com/search/Turnstile%20Gravity)
+
 ### Falling In Reverse
 
 1. [Watch the World Burn](https://open.spotify.com/search/Falling%20In%20Reverse%20Watch%20the%20World%20Burn)
@@ -102,6 +120,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [The Drug in Me Is You](https://open.spotify.com/search/Falling%20In%20Reverse%20The%20Drug%20in%20Me%20Is%20You)
 5. [Voices in My Head](https://open.spotify.com/search/Falling%20In%20Reverse%20Voices%20in%20My%20Head)
 6. [Zombified](https://open.spotify.com/search/Falling%20In%20Reverse%20Zombified)
+
+🤘 Fan favourites: [Raised by Wolves](https://open.spotify.com/search/Falling%20In%20Reverse%20Raised%20by%20Wolves) · [Good Girls Bad Guys](https://open.spotify.com/search/Falling%20In%20Reverse%20Good%20Girls%20Bad%20Guys) · [Fashionably Late](https://open.spotify.com/search/Falling%20In%20Reverse%20Fashionably%20Late)
 
 ### The Prodigy
 
@@ -112,6 +132,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Out of Space](https://open.spotify.com/search/The%20Prodigy%20Out%20of%20Space)
 6. [Smack My Bitch Up](https://open.spotify.com/search/The%20Prodigy%20Smack%20My%20Bitch%20Up)
 
+🤘 Fan favourites: [Their Law](https://open.spotify.com/search/The%20Prodigy%20Their%20Law) · [Poison](https://open.spotify.com/search/The%20Prodigy%20Poison) · [Diesel Power](https://open.spotify.com/search/The%20Prodigy%20Diesel%20Power)
+
 ### Motionless In White
 
 1. [Another Life](https://open.spotify.com/search/Motionless%20In%20White%20Another%20Life)
@@ -120,6 +142,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Voices](https://open.spotify.com/search/Motionless%20In%20White%20Voices)
 5. [Thoughts & Prayers](https://open.spotify.com/search/Motionless%20In%20White%20Thoughts%20%26%20Prayers)
 6. [Masterpiece](https://open.spotify.com/search/Motionless%20In%20White%20Masterpiece)
+
+🤘 Fan favourites: [Immaculate Misconception](https://open.spotify.com/search/Motionless%20In%20White%20Immaculate%20Misconception) · [Abigail](https://open.spotify.com/search/Motionless%20In%20White%20Abigail) · [Creatures](https://open.spotify.com/search/Motionless%20In%20White%20Creatures)
 
 ### Bullet For My Valentine
 
@@ -130,6 +154,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [All These Things I Hate (Revolve Around Me)](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20All%20These%20Things%20I%20Hate%20%28Revolve%20Around%20Me%29)
 6. [Waking the Demon](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20Waking%20the%20Demon)
 
+🤘 Fan favourites: [Suffocating Under Words of Sorrow (What Can I Do)](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20Suffocating%20Under%20Words%20of%20Sorrow%20%28What%20Can%20I%20Do%29) · [Ashes of the Innocent](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20Ashes%20of%20the%20Innocent) · [The Last Fight](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20The%20Last%20Fight)
+
 ### Lorna Shore
 
 1. [To the Hellfire](https://open.spotify.com/search/Lorna%20Shore%20To%20the%20Hellfire)
@@ -137,6 +163,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 3. [Pain Remains I: Dancing Like Flames](https://open.spotify.com/search/Lorna%20Shore%20Pain%20Remains%20I%3A%20Dancing%20Like%20Flames)
 4. [Into the Earth](https://open.spotify.com/search/Lorna%20Shore%20Into%20the%20Earth)
 5. [Of the Abyss](https://open.spotify.com/search/Lorna%20Shore%20Of%20the%20Abyss)
+
+🤘 Fan favourites: [...And I Return to Nothingness](https://open.spotify.com/search/Lorna%20Shore%20...And%20I%20Return%20to%20Nothingness) · [Cursed to Die](https://open.spotify.com/search/Lorna%20Shore%20Cursed%20to%20Die)
 
 ### I Prevail
 
@@ -147,6 +175,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Scars](https://open.spotify.com/search/I%20Prevail%20Scars)
 6. [Blank Space](https://open.spotify.com/search/I%20Prevail%20Blank%20Space)
 
+🤘 Fan favourites: [Lifelines](https://open.spotify.com/search/I%20Prevail%20Lifelines) · [Come and Get It](https://open.spotify.com/search/I%20Prevail%20Come%20and%20Get%20It)
+
 ### Nothing But Thieves
 
 1. [Amsterdam](https://open.spotify.com/search/Nothing%20But%20Thieves%20Amsterdam)
@@ -155,6 +185,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Trip Switch](https://open.spotify.com/search/Nothing%20But%20Thieves%20Trip%20Switch)
 5. [Welcome to the DCC](https://open.spotify.com/search/Nothing%20But%20Thieves%20Welcome%20to%20the%20DCC)
 6. [Impossible](https://open.spotify.com/search/Nothing%20But%20Thieves%20Impossible)
+
+🤘 Fan favourites: [Particles](https://open.spotify.com/search/Nothing%20But%20Thieves%20Particles) · [Graveyard Whistling](https://open.spotify.com/search/Nothing%20But%20Thieves%20Graveyard%20Whistling) · [If I Get High](https://open.spotify.com/search/Nothing%20But%20Thieves%20If%20I%20Get%20High)
 
 ### Amon Amarth
 
@@ -165,6 +197,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [The Pursuit of Vikings](https://open.spotify.com/search/Amon%20Amarth%20The%20Pursuit%20of%20Vikings)
 6. [Heidrun](https://open.spotify.com/search/Amon%20Amarth%20Heidrun)
 
+🤘 Fan favourites: [Death in Fire](https://open.spotify.com/search/Amon%20Amarth%20Death%20in%20Fire) · [Victorious March](https://open.spotify.com/search/Amon%20Amarth%20Victorious%20March) · [Cry of the Black Birds](https://open.spotify.com/search/Amon%20Amarth%20Cry%20of%20the%20Black%20Birds)
+
 ### Arch Enemy
 
 1. [Nemesis](https://open.spotify.com/search/Arch%20Enemy%20Nemesis)
@@ -173,6 +207,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [We Will Rise](https://open.spotify.com/search/Arch%20Enemy%20We%20Will%20Rise)
 5. [You Will Know My Name](https://open.spotify.com/search/Arch%20Enemy%20You%20Will%20Know%20My%20Name)
 6. [Deceiver, Deceiver](https://open.spotify.com/search/Arch%20Enemy%20Deceiver%2C%20Deceiver)
+
+🤘 Fan favourites: [Ravenous](https://open.spotify.com/search/Arch%20Enemy%20Ravenous) · [My Apocalypse](https://open.spotify.com/search/Arch%20Enemy%20My%20Apocalypse) · [Dead Eyes See No Future](https://open.spotify.com/search/Arch%20Enemy%20Dead%20Eyes%20See%20No%20Future)
 
 ### Imminence
 
@@ -199,6 +235,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Might Love Myself](https://open.spotify.com/search/Beartooth%20Might%20Love%20Myself)
 6. [Aggressive](https://open.spotify.com/search/Beartooth%20Aggressive)
 
+🤘 Fan favourites: [I Have a Problem](https://open.spotify.com/search/Beartooth%20I%20Have%20a%20Problem) · [Beaten in Lips](https://open.spotify.com/search/Beartooth%20Beaten%20in%20Lips)
+
 ### Bad Religion
 
 1. [Punk Rock Song](https://open.spotify.com/search/Bad%20Religion%20Punk%20Rock%20Song)
@@ -207,6 +245,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [American Jesus](https://open.spotify.com/search/Bad%20Religion%20American%20Jesus)
 5. [Infected](https://open.spotify.com/search/Bad%20Religion%20Infected)
 6. [Generator](https://open.spotify.com/search/Bad%20Religion%20Generator)
+
+🤘 Fan favourites: [We're Only Gonna Die](https://open.spotify.com/search/Bad%20Religion%20We%27re%20Only%20Gonna%20Die) · [Suffer](https://open.spotify.com/search/Bad%20Religion%20Suffer) · [No Control](https://open.spotify.com/search/Bad%20Religion%20No%20Control)
 
 ### Simple Plan
 
@@ -217,6 +257,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Shut Up!](https://open.spotify.com/search/Simple%20Plan%20Shut%20Up%21)
 6. [Jet Lag](https://open.spotify.com/search/Simple%20Plan%20Jet%20Lag)
 
+🤘 Fan favourites: [The Worst Day Ever](https://open.spotify.com/search/Simple%20Plan%20The%20Worst%20Day%20Ever) · [Untitled (How Could This Happen to Me?)](https://open.spotify.com/search/Simple%20Plan%20Untitled%20%28How%20Could%20This%20Happen%20to%20Me%3F%29)
+
 ### Donots
 
 1. [Whatever Happened to the 80s](https://open.spotify.com/search/Donots%20Whatever%20Happened%20to%20the%2080s)
@@ -225,12 +267,16 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [We Got the Noise](https://open.spotify.com/search/Donots%20We%20Got%20the%20Noise)
 5. [Ich mach nicht mehr mit](https://open.spotify.com/search/Donots%20Ich%20mach%20nicht%20mehr%20mit)
 
+🤘 Fan favourites: [Dann ohne mich](https://open.spotify.com/search/Donots%20Dann%20ohne%20mich)
+
 ### Poppy
 
 1. [New Way Out](https://open.spotify.com/search/Poppy%20New%20Way%20Out)
 2. [Concrete](https://open.spotify.com/search/Poppy%20Concrete)
 3. [I Disagree](https://open.spotify.com/search/Poppy%20I%20Disagree)
 4. [BLOODMONEY](https://open.spotify.com/search/Poppy%20BLOODMONEY)
+
+🤘 Fan favourites: [X](https://open.spotify.com/search/Poppy%20X) · [Scary Mask](https://open.spotify.com/search/Poppy%20Scary%20Mask)
 
 ### Trailerpark
 
@@ -281,6 +327,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [The Mob Goes Wild](https://open.spotify.com/search/Clutch%20The%20Mob%20Goes%20Wild)
 5. [Escape from the Prison Planet](https://open.spotify.com/search/Clutch%20Escape%20from%20the%20Prison%20Planet)
 
+🤘 Fan favourites: [Spacegrass](https://open.spotify.com/search/Clutch%20Spacegrass) · [A Shogun Named Marcus](https://open.spotify.com/search/Clutch%20A%20Shogun%20Named%20Marcus)
+
 ### Currents
 
 1. [Better Days](https://open.spotify.com/search/Currents%20Better%20Days)
@@ -320,6 +368,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 3. [Little One](https://open.spotify.com/search/Highly%20Suspect%20Little%20One)
 4. [Bloodfeather](https://open.spotify.com/search/Highly%20Suspect%20Bloodfeather)
 
+🤘 Fan favourites: [Bath Salts](https://open.spotify.com/search/Highly%20Suspect%20Bath%20Salts) · [Mom](https://open.spotify.com/search/Highly%20Suspect%20Mom)
+
 ### Holding Absence
 
 1. [Afterlife](https://open.spotify.com/search/Holding%20Absence%20Afterlife)
@@ -336,6 +386,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Sit Stay Roll Over](https://open.spotify.com/search/Jinjer%20Sit%20Stay%20Roll%20Over)
 5. [Copycat](https://open.spotify.com/search/Jinjer%20Copycat)
 
+🤘 Fan favourites: [Teacher, Teacher!](https://open.spotify.com/search/Jinjer%20Teacher%2C%20Teacher%21) · [Ape](https://open.spotify.com/search/Jinjer%20Ape)
+
 ### Killswitch Engage
 
 1. [My Curse](https://open.spotify.com/search/Killswitch%20Engage%20My%20Curse)
@@ -344,6 +396,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [My Last Serenade](https://open.spotify.com/search/Killswitch%20Engage%20My%20Last%20Serenade)
 5. [Rose of Sharyn](https://open.spotify.com/search/Killswitch%20Engage%20Rose%20of%20Sharyn)
 6. [In Due Time](https://open.spotify.com/search/Killswitch%20Engage%20In%20Due%20Time)
+
+🤘 Fan favourites: [Fixation on the Darkness](https://open.spotify.com/search/Killswitch%20Engage%20Fixation%20on%20the%20Darkness) · [Numbered Days](https://open.spotify.com/search/Killswitch%20Engage%20Numbered%20Days) · [Life to Lifeless](https://open.spotify.com/search/Killswitch%20Engage%20Life%20to%20Lifeless)
 
 ### Mittel Alta
 
@@ -367,6 +421,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Witchcraft](https://open.spotify.com/search/Pendulum%20Witchcraft)
 6. [Crush](https://open.spotify.com/search/Pendulum%20Crush)
 
+🤘 Fan favourites: [Blood Sugar](https://open.spotify.com/search/Pendulum%20Blood%20Sugar) · [Hold Your Colour](https://open.spotify.com/search/Pendulum%20Hold%20Your%20Colour) · [Fasten Your Seatbelt](https://open.spotify.com/search/Pendulum%20Fasten%20Your%20Seatbelt)
+
 ### Showing Teeth
 
 1. [Labyrinth](https://open.spotify.com/search/Showing%20Teeth%20Labyrinth)
@@ -382,6 +438,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Infinite](https://open.spotify.com/search/Silverstein%20Infinite)
 5. [Bleeds No More](https://open.spotify.com/search/Silverstein%20Bleeds%20No%20More)
 
+🤘 Fan favourites: [Discovering the Waterfront](https://open.spotify.com/search/Silverstein%20Discovering%20the%20Waterfront) · [Your Sword Versus My Dagger](https://open.spotify.com/search/Silverstein%20Your%20Sword%20Versus%20My%20Dagger)
+
 ### Sleeping With Sirens
 
 1. [If I'm James Dean, You're Audrey Hepburn](https://open.spotify.com/search/Sleeping%20With%20Sirens%20If%20I%27m%20James%20Dean%2C%20You%27re%20Audrey%20Hepburn)
@@ -389,6 +447,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 3. [Kick Me](https://open.spotify.com/search/Sleeping%20With%20Sirens%20Kick%20Me)
 4. [Do It Now Remember It Later](https://open.spotify.com/search/Sleeping%20With%20Sirens%20Do%20It%20Now%20Remember%20It%20Later)
 5. [Leave It All Behind](https://open.spotify.com/search/Sleeping%20With%20Sirens%20Leave%20It%20All%20Behind)
+
+🤘 Fan favourites: [With Ears to See and Eyes to Hear](https://open.spotify.com/search/Sleeping%20With%20Sirens%20With%20Ears%20to%20See%20and%20Eyes%20to%20Hear) · [Roger Rabbit](https://open.spotify.com/search/Sleeping%20With%20Sirens%20Roger%20Rabbit)
 
 ### SPEED
 
@@ -414,6 +474,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Soak Me in Bleach](https://open.spotify.com/search/The%20Amity%20Affliction%20Soak%20Me%20in%20Bleach)
 5. [Death's Hand](https://open.spotify.com/search/The%20Amity%20Affliction%20Death%27s%20Hand)
 
+🤘 Fan favourites: [I Hate Hartley](https://open.spotify.com/search/The%20Amity%20Affliction%20I%20Hate%20Hartley) · [Chasing Ghosts](https://open.spotify.com/search/The%20Amity%20Affliction%20Chasing%20Ghosts)
+
 ### The Devil Wears Prada
 
 1. [Danger: Wildman](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Danger%3A%20Wildman)
@@ -421,6 +483,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 3. [Born to Lose](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Born%20to%20Lose)
 4. [Chemical](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Chemical)
 5. [Mammoth](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Mammoth)
+
+🤘 Fan favourites: [Dez Moines](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Dez%20Moines) · [Assistant to the Regional Manager](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Assistant%20to%20the%20Regional%20Manager)
 
 ### The Pretty Wild
 
@@ -439,6 +503,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 3. [Pressure](https://open.spotify.com/search/Skindred%20Pressure)
 4. [Kill the Power](https://open.spotify.com/search/Skindred%20Kill%20the%20Power)
 5. [That's My Jam](https://open.spotify.com/search/Skindred%20That%27s%20My%20Jam)
+
+🤘 Fan favourites: [Ninja](https://open.spotify.com/search/Skindred%20Ninja) · [Trouble](https://open.spotify.com/search/Skindred%20Trouble)
 
 ### Wage War
 
@@ -486,6 +552,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 3. [Lady in a Blue Dress](https://open.spotify.com/search/Senses%20Fail%20Lady%20in%20a%20Blue%20Dress)
 4. [Rum Is for Drinking, Not for Burning](https://open.spotify.com/search/Senses%20Fail%20Rum%20Is%20for%20Drinking%2C%20Not%20for%20Burning)
 
+🤘 Fan favourites: [Bite to Break Skin](https://open.spotify.com/search/Senses%20Fail%20Bite%20to%20Break%20Skin) · [Bloody Romance](https://open.spotify.com/search/Senses%20Fail%20Bloody%20Romance)
+
 ### Hanabie
 
 1. [Pardon Me, I Have To Go Now](https://open.spotify.com/search/Hanabie%20Pardon%20Me%2C%20I%20Have%20To%20Go%20Now)
@@ -500,6 +568,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 2. [Saying Sorry](https://open.spotify.com/search/Hawthorne%20Heights%20Saying%20Sorry)
 3. [Niki FM](https://open.spotify.com/search/Hawthorne%20Heights%20Niki%20FM)
 4. [This Is Who We Are](https://open.spotify.com/search/Hawthorne%20Heights%20This%20Is%20Who%20We%20Are)
+
+🤘 Fan favourites: [Silver Bullet](https://open.spotify.com/search/Hawthorne%20Heights%20Silver%20Bullet) · [Decembers](https://open.spotify.com/search/Hawthorne%20Heights%20Decembers)
 
 ### Hot Mulligan
 

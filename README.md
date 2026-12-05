@@ -5,6 +5,9 @@ announced line-up and the songs you should know from every band before you go:
 **[SONGS.md](SONGS.md)** – 376 songs for 73 bands. Headliners get 10, the big names 5–6, and the
 smaller bands up to 5. Each song links to Spotify.
 
+For die-hard fans there are also **91 fan favourites** for 34 bands: album tracks, old songs and live
+staples that aren't among a band's most-streamed songs ([`playlist-fan-favourites.txt`](playlist-fan-favourites.txt)).
+
 ## The line-up (as of 5 December 2026)
 
 75 acts were announced in three waves (15 Sep, 21 Oct and 13 Nov 2026). 73 of them are listed here.
@@ -24,6 +27,9 @@ This works with a **free** Spotify account and needs no developer account:
 3. Choose **Spotify** as the destination and log in. The site creates the playlist and shows any songs it
    couldn't match.
 
+Do the same with [`playlist-fan-favourites.txt`](playlist-fan-favourites.txt) to get a second playlist with
+the fan favourites, or paste both lists together for one big playlist.
+
 This also works on the iPhone in Safari. If you'd rather add songs one by one, tap them in [SONGS.md](SONGS.md).
 
 ## Files
@@ -31,10 +37,12 @@ This also works on the iPhone in Safari. If you'd rather add songs one by one, t
 | File | What it is |
 |---|---|
 | `SONGS.md` | The song list, grouped by band, with Spotify links |
-| `playlist.txt` | The same list as `Artist - Song` for import sites |
+| `playlist.txt` | The hits as `Artist - Song` for import sites |
+| `playlist-fan-favourites.txt` | The fan favourites in the same format |
 | `data/lineup.tsv` | Bands, announcement wave, headliner yes/no |
-| `data/hits.tsv` | Songs per band (`band<TAB>song`). Edit this, then run `python3 make_songlist.py` |
-| `make_songlist.py` | Rebuilds `SONGS.md` and `playlist.txt` from `data/` |
+| `data/hits.tsv` | Hits per band (`band<TAB>song`). Edit this, then run `python3 make_songlist.py` |
+| `data/deepcuts.tsv` | Fan favourites per band, same format |
+| `make_songlist.py` | Rebuilds `SONGS.md` and both playlist files from `data/` |
 | `make_playlist.py` | Optional: builds the playlist through the Spotify API (Premium only) |
 
 ## Optional: build the playlist with a script (needs Spotify Premium)
