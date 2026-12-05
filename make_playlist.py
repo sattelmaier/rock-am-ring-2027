@@ -8,7 +8,7 @@ Only the Python standard library is used. Run:
     python3 make_playlist.py --export                              # write playlist.txt, no Spotify needed
 
 How it works
-- data/lineup.tsv lists the bands. Headliners get 5 songs, everyone else 3.
+- data/lineup.tsv lists the bands. Headliners get up to 10 songs, everyone else up to 6.
 - data/hits.tsv lists hand-picked songs per band. Each one is looked up with Spotify search.
 - A band with fewer hand-picked songs is filled up from Spotify search results for the
   artist (search results come roughly in popularity order). Spotify removed the
@@ -49,8 +49,8 @@ SCOPES = "playlist-modify-private playlist-modify-public"
 API = "https://api.spotify.com/v1"
 PLAYLIST_NAME = "Rock am Ring 2027 – Hits to know"
 PLAYLIST_DESC = "The songs to know from every band announced for Rock am Ring 2027 (4–6 June, Nürburgring)."
-HEADLINER_SONGS = 5
-OTHER_SONGS = 3
+HEADLINER_SONGS = 10
+OTHER_SONGS = 6
 
 
 # ---------------------------------------------------------------- data
