@@ -1,74 +1,74 @@
-band	wave	headliner	spotify_artist_id	note
-blink-182	1	yes		
-Die Toten Hosen	1	yes		
-Bring Me The Horizon	1	yes		
-Faith No More	1	no		festival-exclusive reunion show
-Parkway Drive	1	no		
-Evanescence	1	no		
-Billy Talent	1	no		
-Turnstile	1	no		
-Falling In Reverse	1	no		
-The Prodigy	1	no		
-Motionless In White	1	no		
-Bullet For My Valentine	1	no		
-Lorna Shore	1	no		
-I Prevail	1	no		
-Nothing But Thieves	1	no		
-Amon Amarth	1	no		
-Arch Enemy	1	no		
-Imminence	1	no		
-Orbit Culture	1	no		
-Beartooth	1	no		
-Bad Religion	1	no		
-Simple Plan	1	no		
-Donots	1	no		
-Poppy	1	no		
-Trailerpark	1	no		
-Ski Aggu	1	no		
-Alexander Marcus	2	no		
-As December Falls	2	no		
-Betontod	2	no		
-Cenobia	2	no		
-Clutch	2	no		
-Currents	2	no		
-From Ashes to New	2	no		
-Guilt Trip	2	no		
-Haywire	2	no		
-Highly Suspect	2	no		
-Holding Absence	2	no		
-Jinjer	2	no		
-Killswitch Engage	2	no		
-Mittel Alta	2	no		
-Novelists	2	no		
-Pendulum	2	no		
-Showing Teeth	2	no		
-Silverstein	2	no		
-Sleeping With Sirens	2	no		
-SPEED	2	no		
-The Butcher Sisters	2	no		announced as TBS
-The Amity Affliction	2	no		
-The Devil Wears Prada	2	no		
-The Pretty Wild	2	no		
-Skindred	3	no		
-Wage War	3	no		
-Ghostemane	3	no		
-After The Burial	3	no		
-ERRA	3	no		
-Igorrr	3	no		
-Senses Fail	3	no		
-Hanabie	3	no		
-Hawthorne Heights	3	no		
-Hot Mulligan	3	no		
-Hot Milk	3	no		
-Esther Graf	3	no		
-Villanelle	3	no		
-Blue Medusa	3	no		new band of Alissa White-Gluz
-Dayseeker	3?	no		in coverage, wave not confirmed
-ASAVA	3?	no		in coverage, wave not confirmed
-Cage Fight	3?	no		in coverage, wave not confirmed
-Ladrones	3?	no		in coverage, wave not confirmed
-Leap	3?	no		in coverage, wave not confirmed
-Melrose Avenue	3?	no		in coverage, wave not confirmed
-Slomosa	3?	no		in coverage, wave not confirmed
-Solence	3?	no		in coverage, wave not confirmed
-THEDARK.FM	3?	no		in coverage, wave not confirmed
+band	wave	headliner	genres	style	spotify_artist_id	note
+blink-182	1	yes	Pop-punk	Fast, catchy Californian pop-punk; the sound of the early 2000s		
+Die Toten Hosen	1	yes	Punk rock; German-language	Düsseldorf punk legends; huge singalong anthems		
+Bring Me The Horizon	1	yes	Metalcore; Alternative metal; Electronic	Started as deathcore, now big arena rock with electronics		
+Faith No More	1	no	Alternative metal	Mike Patton's genre-hopping 90s alt-metal		festival-exclusive reunion show
+Parkway Drive	1	no	Metalcore	Australian metalcore with arena-sized riffs and pyro		
+Evanescence	1	no	Alternative metal	Gothic rock with piano and Amy Lee's huge voice		
+Billy Talent	1	no	Punk rock; Alternative rock	Canadian punk with sharp guitars and high, urgent vocals		
+Turnstile	1	no	Hardcore; Alternative rock	Hardcore punk that grooves and floats; very danceable		
+Falling In Reverse	1	no	Post-hardcore; Metalcore	Over-the-top mix of metalcore, rap and pop		
+The Prodigy	1	no	Electronic	90s rave and big beat, played like a punk band		
+Motionless In White	1	no	Metalcore	Gothic, industrial-tinged metalcore		
+Bullet For My Valentine	1	no	Metalcore	Welsh metalcore with classic metal solos		
+Lorna Shore	1	no	Deathcore	Symphonic deathcore; extremely heavy, with famous screams		
+I Prevail	1	no	Metalcore	Metalcore with big pop choruses		
+Nothing But Thieves	1	no	Alternative rock	British alternative rock with a falsetto singer		
+Amon Amarth	1	no	Melodic death metal	Swedish Viking-themed melodic death metal; mid-tempo and epic		
+Arch Enemy	1	no	Melodic death metal	Swedish melodic death metal with twin guitar leads		
+Imminence	1	no	Metalcore	Swedish metalcore with violin and melancholy		
+Orbit Culture	1	no	Melodic death metal	Swedish groove and melodic death metal; huge and cinematic		
+Beartooth	1	no	Metalcore; Hardcore	Energetic metalcore with hardcore punk edges		
+Bad Religion	1	no	Punk rock	Melodic LA punk since 1980; fast, smart lyrics		
+Simple Plan	1	no	Pop-punk	Canadian pop-punk; the soundtrack to every 2000s teenager		
+Donots	1	no	Punk rock; German-language	Punk rock from Ibbenbüren; English and German songs		
+Poppy	1	no	Alternative metal; Experimental	Shifts between bubblegum pop and crushing metal		
+Trailerpark	1	no	Rap; German-language	Provocative, comic German rap crew		
+Ski Aggu	1	no	Rap; Party; German-language	Berlin party rap; Germany's festival meme		
+Alexander Marcus	2	no	Party; Electronic; German-language	Ironic 'electrolore': schlager plus techno		
+As December Falls	2	no	Pop-punk; Alternative rock	British pop-punk and alt rock		
+Betontod	2	no	Punk rock; German-language	Punk rock from Rheinberg; German lyrics, big choruses		
+Cenobia	2	no	Alternative metal; Metalcore	Australian heavy alt-metal artist		
+Clutch	2	no	Stoner rock	Groovy, bluesy hard rock from Maryland		
+Currents	2	no	Metalcore	Melodic, technical US metalcore		
+From Ashes to New	2	no	Nu metal	Nu metal revival in the style of Linkin Park		
+Guilt Trip	2	no	Hardcore	Heavy, groovy hardcore from Manchester		
+Haywire	2	no	Hardcore	Boston hardcore		
+Highly Suspect	2	no	Alternative rock	Gritty alternative rock with blues and grunge		
+Holding Absence	2	no	Post-hardcore	Welsh post-hardcore; emotional and atmospheric		
+Jinjer	2	no	Progressive metal; Metalcore	Ukrainian progressive metal; Tatiana switches clean and growl		
+Killswitch Engage	2	no	Metalcore	The classic metalcore band: heavy riffs, big clean choruses		
+Mittel Alta	2	no	Rap; Party; German-language	Comedy 'medieval trap' rap duo		
+Novelists	2	no	Metalcore; Progressive metal	French progressive metalcore		
+Pendulum	2	no	Electronic	Australian drum and bass with rock guitars; huge live		
+Showing Teeth	2	no	Metalcore	Nashville metalcore newcomer		
+Silverstein	2	no	Post-hardcore; Emo	Canadian post-hardcore and emo since 2000		
+Sleeping With Sirens	2	no	Post-hardcore	Post-hardcore with Kellin Quinn's very high voice		
+SPEED	2	no	Hardcore	Sydney hardcore; fast, raw, mosh-heavy		
+The Butcher Sisters	2	no	Metalcore; Party; German-language	German party metalcore with satirical lyrics		announced as TBS
+The Amity Affliction	2	no	Metalcore	Australian metalcore with dark, honest lyrics		
+The Devil Wears Prada	2	no	Metalcore	Metalcore veterans from Ohio		
+The Pretty Wild	2	no	Alternative metal	Theatrical, glam-styled alt-metal		
+Skindred	3	no	Nu metal	Welsh reggae plus metal ('ragga metal'); great live party		
+Wage War	3	no	Metalcore	Heavy, modern US metalcore		
+Ghostemane	3	no	Rap; Nu metal; Experimental	Dark rap mixed with industrial metal and noise		
+After The Burial	3	no	Progressive metal	Progressive metal with djent riffs		
+ERRA	3	no	Progressive metal; Metalcore	Technical, atmospheric progressive metalcore		
+Igorrr	3	no	Experimental	Baroque, opera, breakcore and metal at once		
+Senses Fail	3	no	Emo; Post-hardcore	2000s emo and post-hardcore		
+Hanabie	3	no	Metalcore	Japanese metalcore with kawaii and J-pop elements		
+Hawthorne Heights	3	no	Emo; Post-hardcore	2000s emo classic		
+Hot Mulligan	3	no	Emo; Pop-punk	Michigan emo with twinkly guitars and shouted choruses		
+Hot Milk	3	no	Pop-punk; Alternative rock	Manchester pop-punk and alt rock		
+Esther Graf	3	no	Rap; German-language	German pop singer and rapper		
+Villanelle	3	no	Alternative rock	Young British grunge and britrock band		
+Blue Medusa	3	no	Alternative metal	Alissa White-Gluz's new band, ex-Arch Enemy		new band of Alissa White-Gluz
+Dayseeker	3?	no	Post-hardcore	Dreamy, melancholic post-hardcore		in coverage, wave not confirmed
+ASAVA	3?	no	Alternative metal	Alternative and progressive metal		in coverage, wave not confirmed
+Cage Fight	3?	no	Hardcore	Hardcore crossed with metal		in coverage, wave not confirmed
+Ladrones	3?	no	Nu metal; Rap	Mexican Spanish-language rap metal		in coverage, wave not confirmed
+Leap	3?	no	Alternative rock	London alternative rock		in coverage, wave not confirmed
+Melrose Avenue	3?	no	Metalcore	Australian pop-metalcore		in coverage, wave not confirmed
+Slomosa	3?	no	Stoner rock	Norwegian desert and stoner rock		in coverage, wave not confirmed
+Solence	3?	no	Alternative rock; Electronic	Swedish rock with electronic and pop hooks		in coverage, wave not confirmed
+THEDARK.FM	3?	no	Alternative metal	Los Angeles heavy alt-rock		in coverage, wave not confirmed

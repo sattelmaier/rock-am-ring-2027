@@ -5,6 +5,9 @@ announced line-up and the songs you should know from every band before you go:
 **[SONGS.md](SONGS.md)** – 376 songs for 73 bands. Headliners get 10, the big names 5–6, and the
 smaller bands up to 5. Each song links to Spotify.
 
+Every band has **genre tags** and a one-line description of its sound, and SONGS.md starts with a
+**bands-by-genre index**, so you can find the smaller bands that match your taste.
+
 For die-hard fans there are also **91 fan favourites** for 34 bands: album tracks, old songs and live
 staples that aren't among a band's most-streamed songs ([`playlist-fan-favourites.txt`](playlist-fan-favourites.txt)).
 
@@ -39,7 +42,7 @@ This also works on the iPhone in Safari. If you'd rather add songs one by one, t
 | `SONGS.md` | The song list, grouped by band, with Spotify links |
 | `playlist.txt` | The hits as `Artist - Song` for import sites |
 | `playlist-fan-favourites.txt` | The fan favourites in the same format |
-| `data/lineup.tsv` | Bands, announcement wave, headliner yes/no |
+| `data/lineup.tsv` | Bands, announcement wave, headliner yes/no, genre tags, style description |
 | `data/hits.tsv` | Hits per band (`band<TAB>song`). Edit this, then run `python3 make_songlist.py` |
 | `data/deepcuts.tsv` | Fan favourites per band, same format |
 | `make_songlist.py` | Rebuilds `SONGS.md` and both playlist files from `data/` |

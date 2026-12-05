@@ -8,9 +8,34 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 **🤘 Fan favourites** are songs for die-hard fans: album tracks, old songs and live staples that are not among the band's most-streamed songs, but that the crowd will know when they play them. Newer bands have no fan favourites yet, because their catalogue is still small.
 
+## Bands by genre
+
+Bands can have more than one tag. Tap a band to jump to its songs.
+
+- **Metalcore** (21): [Bring Me The Horizon](#bring-me-the-horizon), [Parkway Drive](#parkway-drive), [Falling In Reverse](#falling-in-reverse), [Motionless In White](#motionless-in-white), [Bullet For My Valentine](#bullet-for-my-valentine), [I Prevail](#i-prevail), [Imminence](#imminence), [Beartooth](#beartooth), [Cenobia](#cenobia), [Currents](#currents), [Jinjer](#jinjer), [Killswitch Engage](#killswitch-engage), [Novelists](#novelists), [Showing Teeth](#showing-teeth), [The Butcher Sisters](#the-butcher-sisters), [The Amity Affliction](#the-amity-affliction), [The Devil Wears Prada](#the-devil-wears-prada), [Wage War](#wage-war), [ERRA](#erra), [Hanabie](#hanabie), [Melrose Avenue](#melrose-avenue)
+- **Alternative metal** (9): [Bring Me The Horizon](#bring-me-the-horizon), [Faith No More](#faith-no-more), [Evanescence](#evanescence), [Poppy](#poppy), [Cenobia](#cenobia), [The Pretty Wild](#the-pretty-wild), [Blue Medusa](#blue-medusa), [ASAVA](#asava), [THEDARK.FM](#thedarkfm)
+- **Alternative rock** (9): [Billy Talent](#billy-talent), [Turnstile](#turnstile), [Nothing But Thieves](#nothing-but-thieves), [As December Falls](#as-december-falls), [Highly Suspect](#highly-suspect), [Hot Milk](#hot-milk), [Villanelle](#villanelle), [Leap](#leap), [Solence](#solence)
+- **German-language** (9): [Die Toten Hosen](#die-toten-hosen), [Donots](#donots), [Trailerpark](#trailerpark), [Ski Aggu](#ski-aggu), [Alexander Marcus](#alexander-marcus), [Betontod](#betontod), [Mittel Alta](#mittel-alta), [The Butcher Sisters](#the-butcher-sisters), [Esther Graf](#esther-graf)
+- **Post-hardcore** (7): [Falling In Reverse](#falling-in-reverse), [Holding Absence](#holding-absence), [Silverstein](#silverstein), [Sleeping With Sirens](#sleeping-with-sirens), [Senses Fail](#senses-fail), [Hawthorne Heights](#hawthorne-heights), [Dayseeker](#dayseeker)
+- **Hardcore** (6): [Turnstile](#turnstile), [Beartooth](#beartooth), [Guilt Trip](#guilt-trip), [Haywire](#haywire), [SPEED](#speed), [Cage Fight](#cage-fight)
+- **Rap** (6): [Trailerpark](#trailerpark), [Ski Aggu](#ski-aggu), [Mittel Alta](#mittel-alta), [Ghostemane](#ghostemane), [Esther Graf](#esther-graf), [Ladrones](#ladrones)
+- **Electronic** (5): [Bring Me The Horizon](#bring-me-the-horizon), [The Prodigy](#the-prodigy), [Alexander Marcus](#alexander-marcus), [Pendulum](#pendulum), [Solence](#solence)
+- **Pop-punk** (5): [blink-182](#blink-182), [Simple Plan](#simple-plan), [As December Falls](#as-december-falls), [Hot Mulligan](#hot-mulligan), [Hot Milk](#hot-milk)
+- **Punk rock** (5): [Die Toten Hosen](#die-toten-hosen), [Billy Talent](#billy-talent), [Bad Religion](#bad-religion), [Donots](#donots), [Betontod](#betontod)
+- **Emo** (4): [Silverstein](#silverstein), [Senses Fail](#senses-fail), [Hawthorne Heights](#hawthorne-heights), [Hot Mulligan](#hot-mulligan)
+- **Nu metal** (4): [From Ashes to New](#from-ashes-to-new), [Skindred](#skindred), [Ghostemane](#ghostemane), [Ladrones](#ladrones)
+- **Party** (4): [Ski Aggu](#ski-aggu), [Alexander Marcus](#alexander-marcus), [Mittel Alta](#mittel-alta), [The Butcher Sisters](#the-butcher-sisters)
+- **Progressive metal** (4): [Jinjer](#jinjer), [Novelists](#novelists), [After The Burial](#after-the-burial), [ERRA](#erra)
+- **Experimental** (3): [Poppy](#poppy), [Ghostemane](#ghostemane), [Igorrr](#igorrr)
+- **Melodic death metal** (3): [Amon Amarth](#amon-amarth), [Arch Enemy](#arch-enemy), [Orbit Culture](#orbit-culture)
+- **Stoner rock** (2): [Clutch](#clutch), [Slomosa](#slomosa)
+- **Deathcore** (1): [Lorna Shore](#lorna-shore)
+
 ## Headliners
 
 ### blink-182
+
+*Pop-punk* – Fast, catchy Californian pop-punk; the sound of the early 2000s
 
 1. [All the Small Things](https://open.spotify.com/search/blink-182%20All%20the%20Small%20Things)
 2. [What's My Age Again?](https://open.spotify.com/search/blink-182%20What%27s%20My%20Age%20Again%3F)
@@ -27,6 +52,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Die Toten Hosen
 
+*Punk rock · German-language* – Düsseldorf punk legends; huge singalong anthems
+
 1. [Tage wie diese](https://open.spotify.com/search/Die%20Toten%20Hosen%20Tage%20wie%20diese)
 2. [Hier kommt Alex](https://open.spotify.com/search/Die%20Toten%20Hosen%20Hier%20kommt%20Alex)
 3. [Zehn kleine Jägermeister](https://open.spotify.com/search/Die%20Toten%20Hosen%20Zehn%20kleine%20J%C3%A4germeister)
@@ -41,6 +68,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Opel-Gang](https://open.spotify.com/search/Die%20Toten%20Hosen%20Opel-Gang) · [Nur zu Besuch](https://open.spotify.com/search/Die%20Toten%20Hosen%20Nur%20zu%20Besuch) · [Liebeslied](https://open.spotify.com/search/Die%20Toten%20Hosen%20Liebeslied) · [Wort zum Sonntag](https://open.spotify.com/search/Die%20Toten%20Hosen%20Wort%20zum%20Sonntag) · [Alles wird vorübergehen](https://open.spotify.com/search/Die%20Toten%20Hosen%20Alles%20wird%20vor%C3%BCbergehen)
 
 ### Bring Me The Horizon
+
+*Metalcore · Alternative metal · Electronic* – Started as deathcore, now big arena rock with electronics
 
 1. [Can You Feel My Heart](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Can%20You%20Feel%20My%20Heart)
 2. [Throne](https://open.spotify.com/search/Bring%20Me%20The%20Horizon%20Throne)
@@ -57,7 +86,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ## First wave (15 Sep 2026)
 
-### Faith No More – *festival-exclusive reunion show*
+### Faith No More
+
+*Alternative metal* – Mike Patton's genre-hopping 90s alt-metal (festival-exclusive reunion show)
 
 1. [Epic](https://open.spotify.com/search/Faith%20No%20More%20Epic)
 2. [Midlife Crisis](https://open.spotify.com/search/Faith%20No%20More%20Midlife%20Crisis)
@@ -70,6 +101,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Parkway Drive
 
+*Metalcore* – Australian metalcore with arena-sized riffs and pyro
+
 1. [Wild Eyes](https://open.spotify.com/search/Parkway%20Drive%20Wild%20Eyes)
 2. [Vice Grip](https://open.spotify.com/search/Parkway%20Drive%20Vice%20Grip)
 3. [Prey](https://open.spotify.com/search/Parkway%20Drive%20Prey)
@@ -80,6 +113,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Romance Is Dead](https://open.spotify.com/search/Parkway%20Drive%20Romance%20Is%20Dead) · [Boneyards](https://open.spotify.com/search/Parkway%20Drive%20Boneyards) · [Home Is for the Heartless](https://open.spotify.com/search/Parkway%20Drive%20Home%20Is%20for%20the%20Heartless)
 
 ### Evanescence
+
+*Alternative metal* – Gothic rock with piano and Amy Lee's huge voice
 
 1. [Bring Me to Life](https://open.spotify.com/search/Evanescence%20Bring%20Me%20to%20Life)
 2. [My Immortal](https://open.spotify.com/search/Evanescence%20My%20Immortal)
@@ -92,6 +127,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Billy Talent
 
+*Punk rock · Alternative rock* – Canadian punk with sharp guitars and high, urgent vocals
+
 1. [Red Flag](https://open.spotify.com/search/Billy%20Talent%20Red%20Flag)
 2. [Fallen Leaves](https://open.spotify.com/search/Billy%20Talent%20Fallen%20Leaves)
 3. [Rusted from the Rain](https://open.spotify.com/search/Billy%20Talent%20Rusted%20from%20the%20Rain)
@@ -102,6 +139,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [This Is How It Goes](https://open.spotify.com/search/Billy%20Talent%20This%20Is%20How%20It%20Goes) · [Nothing to Lose](https://open.spotify.com/search/Billy%20Talent%20Nothing%20to%20Lose) · [The Ex](https://open.spotify.com/search/Billy%20Talent%20The%20Ex)
 
 ### Turnstile
+
+*Hardcore · Alternative rock* – Hardcore punk that grooves and floats; very danceable
 
 1. [Holiday](https://open.spotify.com/search/Turnstile%20Holiday)
 2. [Mystery](https://open.spotify.com/search/Turnstile%20Mystery)
@@ -114,6 +153,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Falling In Reverse
 
+*Post-hardcore · Metalcore* – Over-the-top mix of metalcore, rap and pop
+
 1. [Watch the World Burn](https://open.spotify.com/search/Falling%20In%20Reverse%20Watch%20the%20World%20Burn)
 2. [Ronald](https://open.spotify.com/search/Falling%20In%20Reverse%20Ronald)
 3. [Popular Monster](https://open.spotify.com/search/Falling%20In%20Reverse%20Popular%20Monster)
@@ -124,6 +165,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Raised by Wolves](https://open.spotify.com/search/Falling%20In%20Reverse%20Raised%20by%20Wolves) · [Good Girls Bad Guys](https://open.spotify.com/search/Falling%20In%20Reverse%20Good%20Girls%20Bad%20Guys) · [Fashionably Late](https://open.spotify.com/search/Falling%20In%20Reverse%20Fashionably%20Late)
 
 ### The Prodigy
+
+*Electronic* – 90s rave and big beat, played like a punk band
 
 1. [Firestarter](https://open.spotify.com/search/The%20Prodigy%20Firestarter)
 2. [Breathe](https://open.spotify.com/search/The%20Prodigy%20Breathe)
@@ -136,6 +179,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Motionless In White
 
+*Metalcore* – Gothic, industrial-tinged metalcore
+
 1. [Another Life](https://open.spotify.com/search/Motionless%20In%20White%20Another%20Life)
 2. [Werewolf](https://open.spotify.com/search/Motionless%20In%20White%20Werewolf)
 3. [Eternally Yours](https://open.spotify.com/search/Motionless%20In%20White%20Eternally%20Yours)
@@ -146,6 +191,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Immaculate Misconception](https://open.spotify.com/search/Motionless%20In%20White%20Immaculate%20Misconception) · [Abigail](https://open.spotify.com/search/Motionless%20In%20White%20Abigail) · [Creatures](https://open.spotify.com/search/Motionless%20In%20White%20Creatures)
 
 ### Bullet For My Valentine
+
+*Metalcore* – Welsh metalcore with classic metal solos
 
 1. [Tears Don't Fall](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20Tears%20Don%27t%20Fall)
 2. [Scream Aim Fire](https://open.spotify.com/search/Bullet%20For%20My%20Valentine%20Scream%20Aim%20Fire)
@@ -158,6 +205,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Lorna Shore
 
+*Deathcore* – Symphonic deathcore; extremely heavy, with famous screams
+
 1. [To the Hellfire](https://open.spotify.com/search/Lorna%20Shore%20To%20the%20Hellfire)
 2. [Sun//Eater](https://open.spotify.com/search/Lorna%20Shore%20Sun//Eater)
 3. [Pain Remains I: Dancing Like Flames](https://open.spotify.com/search/Lorna%20Shore%20Pain%20Remains%20I%3A%20Dancing%20Like%20Flames)
@@ -167,6 +216,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [...And I Return to Nothingness](https://open.spotify.com/search/Lorna%20Shore%20...And%20I%20Return%20to%20Nothingness) · [Cursed to Die](https://open.spotify.com/search/Lorna%20Shore%20Cursed%20to%20Die)
 
 ### I Prevail
+
+*Metalcore* – Metalcore with big pop choruses
 
 1. [Bad Things](https://open.spotify.com/search/I%20Prevail%20Bad%20Things)
 2. [Hurricane](https://open.spotify.com/search/I%20Prevail%20Hurricane)
@@ -179,6 +230,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Nothing But Thieves
 
+*Alternative rock* – British alternative rock with a falsetto singer
+
 1. [Amsterdam](https://open.spotify.com/search/Nothing%20But%20Thieves%20Amsterdam)
 2. [Sorry](https://open.spotify.com/search/Nothing%20But%20Thieves%20Sorry)
 3. [Is Everybody Going Crazy?](https://open.spotify.com/search/Nothing%20But%20Thieves%20Is%20Everybody%20Going%20Crazy%3F)
@@ -189,6 +242,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Particles](https://open.spotify.com/search/Nothing%20But%20Thieves%20Particles) · [Graveyard Whistling](https://open.spotify.com/search/Nothing%20But%20Thieves%20Graveyard%20Whistling) · [If I Get High](https://open.spotify.com/search/Nothing%20But%20Thieves%20If%20I%20Get%20High)
 
 ### Amon Amarth
+
+*Melodic death metal* – Swedish Viking-themed melodic death metal; mid-tempo and epic
 
 1. [Raise Your Horns](https://open.spotify.com/search/Amon%20Amarth%20Raise%20Your%20Horns)
 2. [Twilight of the Thunder God](https://open.spotify.com/search/Amon%20Amarth%20Twilight%20of%20the%20Thunder%20God)
@@ -201,6 +256,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Arch Enemy
 
+*Melodic death metal* – Swedish melodic death metal with twin guitar leads
+
 1. [Nemesis](https://open.spotify.com/search/Arch%20Enemy%20Nemesis)
 2. [The Eagle Flies Alone](https://open.spotify.com/search/Arch%20Enemy%20The%20Eagle%20Flies%20Alone)
 3. [War Eternal](https://open.spotify.com/search/Arch%20Enemy%20War%20Eternal)
@@ -212,6 +269,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Imminence
 
+*Metalcore* – Swedish metalcore with violin and melancholy
+
 1. [Infectious](https://open.spotify.com/search/Imminence%20Infectious)
 2. [Come What May](https://open.spotify.com/search/Imminence%20Come%20What%20May)
 3. [Continuum](https://open.spotify.com/search/Imminence%20Continuum)
@@ -220,6 +279,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Orbit Culture
 
+*Melodic death metal* – Swedish groove and melodic death metal; huge and cinematic
+
 1. [Vultures of North](https://open.spotify.com/search/Orbit%20Culture%20Vultures%20of%20North)
 2. [Saw](https://open.spotify.com/search/Orbit%20Culture%20Saw)
 3. [Flight of the Fireflies](https://open.spotify.com/search/Orbit%20Culture%20Flight%20of%20the%20Fireflies)
@@ -227,6 +288,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Descent](https://open.spotify.com/search/Orbit%20Culture%20Descent)
 
 ### Beartooth
+
+*Metalcore · Hardcore* – Energetic metalcore with hardcore punk edges
 
 1. [Disease](https://open.spotify.com/search/Beartooth%20Disease)
 2. [In Between](https://open.spotify.com/search/Beartooth%20In%20Between)
@@ -239,6 +302,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Bad Religion
 
+*Punk rock* – Melodic LA punk since 1980; fast, smart lyrics
+
 1. [Punk Rock Song](https://open.spotify.com/search/Bad%20Religion%20Punk%20Rock%20Song)
 2. [21st Century (Digital Boy)](https://open.spotify.com/search/Bad%20Religion%2021st%20Century%20%28Digital%20Boy%29)
 3. [Sorrow](https://open.spotify.com/search/Bad%20Religion%20Sorrow)
@@ -249,6 +314,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [We're Only Gonna Die](https://open.spotify.com/search/Bad%20Religion%20We%27re%20Only%20Gonna%20Die) · [Suffer](https://open.spotify.com/search/Bad%20Religion%20Suffer) · [No Control](https://open.spotify.com/search/Bad%20Religion%20No%20Control)
 
 ### Simple Plan
+
+*Pop-punk* – Canadian pop-punk; the soundtrack to every 2000s teenager
 
 1. [Welcome to My Life](https://open.spotify.com/search/Simple%20Plan%20Welcome%20to%20My%20Life)
 2. [I'm Just a Kid](https://open.spotify.com/search/Simple%20Plan%20I%27m%20Just%20a%20Kid)
@@ -261,6 +328,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Donots
 
+*Punk rock · German-language* – Punk rock from Ibbenbüren; English and German songs
+
 1. [Whatever Happened to the 80s](https://open.spotify.com/search/Donots%20Whatever%20Happened%20to%20the%2080s)
 2. [Calling](https://open.spotify.com/search/Donots%20Calling)
 3. [Stop the Clocks](https://open.spotify.com/search/Donots%20Stop%20the%20Clocks)
@@ -271,6 +340,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Poppy
 
+*Alternative metal · Experimental* – Shifts between bubblegum pop and crushing metal
+
 1. [New Way Out](https://open.spotify.com/search/Poppy%20New%20Way%20Out)
 2. [Concrete](https://open.spotify.com/search/Poppy%20Concrete)
 3. [I Disagree](https://open.spotify.com/search/Poppy%20I%20Disagree)
@@ -280,11 +351,15 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Trailerpark
 
+*Rap · German-language* – Provocative, comic German rap crew
+
 1. [Bleib in der Schule](https://open.spotify.com/search/Trailerpark%20Bleib%20in%20der%20Schule)
 2. [Sterben kannst du überall](https://open.spotify.com/search/Trailerpark%20Sterben%20kannst%20du%20%C3%BCberall)
 3. [Fledermausland](https://open.spotify.com/search/Trailerpark%20Fledermausland)
 
 ### Ski Aggu
+
+*Rap · Party · German-language* – Berlin party rap; Germany's festival meme
 
 1. [Friesenjung](https://open.spotify.com/search/Ski%20Aggu%20Friesenjung)
 2. [Party sein](https://open.spotify.com/search/Ski%20Aggu%20Party%20sein)
@@ -293,10 +368,14 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Alexander Marcus
 
+*Party · Electronic · German-language* – Ironic 'electrolore': schlager plus techno
+
 1. [Hawaii Toast Song](https://open.spotify.com/search/Alexander%20Marcus%20Hawaii%20Toast%20Song)
 2. [Papaya](https://open.spotify.com/search/Alexander%20Marcus%20Papaya)
 
 ### As December Falls
+
+*Pop-punk · Alternative rock* – British pop-punk and alt rock
 
 1. [Therapy](https://open.spotify.com/search/As%20December%20Falls%20Therapy)
 2. [Angry Cry](https://open.spotify.com/search/As%20December%20Falls%20Angry%20Cry)
@@ -306,6 +385,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Betontod
 
+*Punk rock · German-language* – Punk rock from Rheinberg; German lyrics, big choruses
+
 1. [Traum von Freiheit](https://open.spotify.com/search/Betontod%20Traum%20von%20Freiheit)
 2. [Nebel](https://open.spotify.com/search/Betontod%20Nebel)
 3. [Brandstifter](https://open.spotify.com/search/Betontod%20Brandstifter)
@@ -314,12 +395,16 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Cenobia
 
+*Alternative metal · Metalcore* – Australian heavy alt-metal artist
+
 1. [Swallowed By The World](https://open.spotify.com/search/Cenobia%20Swallowed%20By%20The%20World)
 2. [Devour Me](https://open.spotify.com/search/Cenobia%20Devour%20Me)
 3. [Throne of Want](https://open.spotify.com/search/Cenobia%20Throne%20of%20Want)
 4. [Make Us Whole Again](https://open.spotify.com/search/Cenobia%20Make%20Us%20Whole%20Again)
 
 ### Clutch
+
+*Stoner rock* – Groovy, bluesy hard rock from Maryland
 
 1. [Electric Worry](https://open.spotify.com/search/Clutch%20Electric%20Worry)
 2. [The Regulator](https://open.spotify.com/search/Clutch%20The%20Regulator)
@@ -331,6 +416,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Currents
 
+*Metalcore* – Melodic, technical US metalcore
+
 1. [Better Days](https://open.spotify.com/search/Currents%20Better%20Days)
 2. [Remember Me](https://open.spotify.com/search/Currents%20Remember%20Me)
 3. [Let Me Leave](https://open.spotify.com/search/Currents%20Let%20Me%20Leave)
@@ -338,6 +425,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Monsters](https://open.spotify.com/search/Currents%20Monsters)
 
 ### From Ashes to New
+
+*Nu metal* – Nu metal revival in the style of Linkin Park
 
 1. [Crazy](https://open.spotify.com/search/From%20Ashes%20to%20New%20Crazy)
 2. [Through It All](https://open.spotify.com/search/From%20Ashes%20to%20New%20Through%20It%20All)
@@ -347,6 +436,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Guilt Trip
 
+*Hardcore* – Heavy, groovy hardcore from Manchester
+
 1. [Thin Ice](https://open.spotify.com/search/Guilt%20Trip%20Thin%20Ice)
 2. [Surrounded by Pain](https://open.spotify.com/search/Guilt%20Trip%20Surrounded%20by%20Pain)
 3. [Tearing Your Life Away](https://open.spotify.com/search/Guilt%20Trip%20Tearing%20Your%20Life%20Away)
@@ -355,6 +446,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Haywire
 
+*Hardcore* – Boston hardcore
+
 1. [Interstate Love Affair](https://open.spotify.com/search/Haywire%20Interstate%20Love%20Affair)
 2. [Sincerely Yours](https://open.spotify.com/search/Haywire%20Sincerely%20Yours)
 3. [Feeling Depressed?](https://open.spotify.com/search/Haywire%20Feeling%20Depressed%3F)
@@ -362,6 +455,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [LIKE A TRAIN](https://open.spotify.com/search/Haywire%20LIKE%20A%20TRAIN)
 
 ### Highly Suspect
+
+*Alternative rock* – Gritty alternative rock with blues and grunge
 
 1. [My Name Is Human](https://open.spotify.com/search/Highly%20Suspect%20My%20Name%20Is%20Human)
 2. [Lydia](https://open.spotify.com/search/Highly%20Suspect%20Lydia)
@@ -372,6 +467,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Holding Absence
 
+*Post-hardcore* – Welsh post-hardcore; emotional and atmospheric
+
 1. [Afterlife](https://open.spotify.com/search/Holding%20Absence%20Afterlife)
 2. [Gravity](https://open.spotify.com/search/Holding%20Absence%20Gravity)
 3. [Like a Shadow](https://open.spotify.com/search/Holding%20Absence%20Like%20a%20Shadow)
@@ -379,6 +476,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [A Crooked Melody](https://open.spotify.com/search/Holding%20Absence%20A%20Crooked%20Melody)
 
 ### Jinjer
+
+*Progressive metal · Metalcore* – Ukrainian progressive metal; Tatiana switches clean and growl
 
 1. [Pisces](https://open.spotify.com/search/Jinjer%20Pisces)
 2. [Judgement (& Punishment)](https://open.spotify.com/search/Jinjer%20Judgement%20%28%26%20Punishment%29)
@@ -389,6 +488,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Teacher, Teacher!](https://open.spotify.com/search/Jinjer%20Teacher%2C%20Teacher%21) · [Ape](https://open.spotify.com/search/Jinjer%20Ape)
 
 ### Killswitch Engage
+
+*Metalcore* – The classic metalcore band: heavy riffs, big clean choruses
 
 1. [My Curse](https://open.spotify.com/search/Killswitch%20Engage%20My%20Curse)
 2. [The End of Heartache](https://open.spotify.com/search/Killswitch%20Engage%20The%20End%20of%20Heartache)
@@ -401,10 +502,14 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Mittel Alta
 
+*Rap · Party · German-language* – Comedy 'medieval trap' rap duo
+
 1. [Der Chef ist tot](https://open.spotify.com/search/Mittel%20Alta%20Der%20Chef%20ist%20tot)
 2. [Ein Todesurteil](https://open.spotify.com/search/Mittel%20Alta%20Ein%20Todesurteil)
 
 ### Novelists
+
+*Metalcore · Progressive metal* – French progressive metalcore
 
 1. [The Light, the Fire](https://open.spotify.com/search/Novelists%20The%20Light%2C%20the%20Fire)
 2. [Gravity](https://open.spotify.com/search/Novelists%20Gravity)
@@ -413,6 +518,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Terrorist](https://open.spotify.com/search/Novelists%20Terrorist)
 
 ### Pendulum
+
+*Electronic* – Australian drum and bass with rock guitars; huge live
 
 1. [Watercolour](https://open.spotify.com/search/Pendulum%20Watercolour)
 2. [Propane Nightmares](https://open.spotify.com/search/Pendulum%20Propane%20Nightmares)
@@ -425,12 +532,16 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Showing Teeth
 
+*Metalcore* – Nashville metalcore newcomer
+
 1. [Labyrinth](https://open.spotify.com/search/Showing%20Teeth%20Labyrinth)
 2. [Rip](https://open.spotify.com/search/Showing%20Teeth%20Rip)
 3. [Bad Exchanges](https://open.spotify.com/search/Showing%20Teeth%20Bad%20Exchanges)
 4. [Make It Out](https://open.spotify.com/search/Showing%20Teeth%20Make%20It%20Out)
 
 ### Silverstein
+
+*Post-hardcore · Emo* – Canadian post-hardcore and emo since 2000
 
 1. [My Heroine](https://open.spotify.com/search/Silverstein%20My%20Heroine)
 2. [Smile in Your Sleep](https://open.spotify.com/search/Silverstein%20Smile%20in%20Your%20Sleep)
@@ -442,6 +553,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Sleeping With Sirens
 
+*Post-hardcore* – Post-hardcore with Kellin Quinn's very high voice
+
 1. [If I'm James Dean, You're Audrey Hepburn](https://open.spotify.com/search/Sleeping%20With%20Sirens%20If%20I%27m%20James%20Dean%2C%20You%27re%20Audrey%20Hepburn)
 2. [If You Can't Hang](https://open.spotify.com/search/Sleeping%20With%20Sirens%20If%20You%20Can%27t%20Hang)
 3. [Kick Me](https://open.spotify.com/search/Sleeping%20With%20Sirens%20Kick%20Me)
@@ -452,13 +565,17 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### SPEED
 
+*Hardcore* – Sydney hardcore; fast, raw, mosh-heavy
+
 1. [Not That Nice](https://open.spotify.com/search/SPEED%20Not%20That%20Nice)
 2. [Real Life Love](https://open.spotify.com/search/SPEED%20Real%20Life%20Love)
 3. [Move](https://open.spotify.com/search/SPEED%20Move)
 4. [A Dumb Dog Gets Flogged](https://open.spotify.com/search/SPEED%20A%20Dumb%20Dog%20Gets%20Flogged)
 5. [We See U](https://open.spotify.com/search/SPEED%20We%20See%20U)
 
-### The Butcher Sisters – *announced as TBS*
+### The Butcher Sisters
+
+*Metalcore · Party · German-language* – German party metalcore with satirical lyrics (announced as TBS)
 
 1. [Bauchtasche](https://open.spotify.com/search/The%20Butcher%20Sisters%20Bauchtasche)
 2. [White Monster](https://open.spotify.com/search/The%20Butcher%20Sisters%20White%20Monster)
@@ -467,6 +584,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Sonnenbrille](https://open.spotify.com/search/The%20Butcher%20Sisters%20Sonnenbrille)
 
 ### The Amity Affliction
+
+*Metalcore* – Australian metalcore with dark, honest lyrics
 
 1. [Open Letter](https://open.spotify.com/search/The%20Amity%20Affliction%20Open%20Letter)
 2. [Don't Lean on Me](https://open.spotify.com/search/The%20Amity%20Affliction%20Don%27t%20Lean%20on%20Me)
@@ -478,6 +597,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### The Devil Wears Prada
 
+*Metalcore* – Metalcore veterans from Ohio
+
 1. [Danger: Wildman](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Danger%3A%20Wildman)
 2. [Hey John, What's Your Name Again?](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Hey%20John%2C%20What%27s%20Your%20Name%20Again%3F)
 3. [Born to Lose](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Born%20to%20Lose)
@@ -487,6 +608,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 🤘 Fan favourites: [Dez Moines](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Dez%20Moines) · [Assistant to the Regional Manager](https://open.spotify.com/search/The%20Devil%20Wears%20Prada%20Assistant%20to%20the%20Regional%20Manager)
 
 ### The Pretty Wild
+
+*Alternative metal* – Theatrical, glam-styled alt-metal
 
 1. [sLeepwALkeR](https://open.spotify.com/search/The%20Pretty%20Wild%20sLeepwALkeR)
 2. [Button Eyes](https://open.spotify.com/search/The%20Pretty%20Wild%20Button%20Eyes)
@@ -498,6 +621,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Skindred
 
+*Nu metal* – Welsh reggae plus metal ('ragga metal'); great live party
+
 1. [Nobody](https://open.spotify.com/search/Skindred%20Nobody)
 2. [Warning](https://open.spotify.com/search/Skindred%20Warning)
 3. [Pressure](https://open.spotify.com/search/Skindred%20Pressure)
@@ -508,6 +633,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Wage War
 
+*Metalcore* – Heavy, modern US metalcore
+
 1. [Stitch](https://open.spotify.com/search/Wage%20War%20Stitch)
 2. [Low](https://open.spotify.com/search/Wage%20War%20Low)
 3. [Manic](https://open.spotify.com/search/Wage%20War%20Manic)
@@ -516,12 +643,16 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Ghostemane
 
+*Rap · Nu metal · Experimental* – Dark rap mixed with industrial metal and noise
+
 1. [Mercury: Retrograde](https://open.spotify.com/search/Ghostemane%20Mercury%3A%20Retrograde)
 2. [Flesh](https://open.spotify.com/search/Ghostemane%20Flesh)
 3. [Andromeda](https://open.spotify.com/search/Ghostemane%20Andromeda)
 4. [Lazaretto](https://open.spotify.com/search/Ghostemane%20Lazaretto)
 
 ### After The Burial
+
+*Progressive metal* – Progressive metal with djent riffs
 
 1. [Lost in the Static](https://open.spotify.com/search/After%20The%20Burial%20Lost%20in%20the%20Static)
 2. [Exit, Exist](https://open.spotify.com/search/After%20The%20Burial%20Exit%2C%20Exist)
@@ -531,6 +662,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### ERRA
 
+*Progressive metal · Metalcore* – Technical, atmospheric progressive metalcore
+
 1. [Snowblood](https://open.spotify.com/search/ERRA%20Snowblood)
 2. [Breach](https://open.spotify.com/search/ERRA%20Breach)
 3. [Alpha Seed](https://open.spotify.com/search/ERRA%20Alpha%20Seed)
@@ -539,6 +672,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Igorrr
 
+*Experimental* – Baroque, opera, breakcore and metal at once
+
 1. [Tout Petit Moineau](https://open.spotify.com/search/Igorrr%20Tout%20Petit%20Moineau)
 2. [ieuD](https://open.spotify.com/search/Igorrr%20ieuD)
 3. [Cheval](https://open.spotify.com/search/Igorrr%20Cheval)
@@ -546,6 +681,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Opus Brain](https://open.spotify.com/search/Igorrr%20Opus%20Brain)
 
 ### Senses Fail
+
+*Emo · Post-hardcore* – 2000s emo and post-hardcore
 
 1. [Buried a Lie](https://open.spotify.com/search/Senses%20Fail%20Buried%20a%20Lie)
 2. [Can't Be Saved](https://open.spotify.com/search/Senses%20Fail%20Can%27t%20Be%20Saved)
@@ -556,6 +693,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Hanabie
 
+*Metalcore* – Japanese metalcore with kawaii and J-pop elements
+
 1. [Pardon Me, I Have To Go Now](https://open.spotify.com/search/Hanabie%20Pardon%20Me%2C%20I%20Have%20To%20Go%20Now)
 2. [OTAKU Lovely Densetsu](https://open.spotify.com/search/Hanabie%20OTAKU%20Lovely%20Densetsu)
 3. [Tasty Survivor](https://open.spotify.com/search/Hanabie%20Tasty%20Survivor)
@@ -563,6 +702,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [Run Away](https://open.spotify.com/search/Hanabie%20Run%20Away)
 
 ### Hawthorne Heights
+
+*Emo · Post-hardcore* – 2000s emo classic
 
 1. [Ohio Is for Lovers](https://open.spotify.com/search/Hawthorne%20Heights%20Ohio%20Is%20for%20Lovers)
 2. [Saying Sorry](https://open.spotify.com/search/Hawthorne%20Heights%20Saying%20Sorry)
@@ -573,6 +714,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Hot Mulligan
 
+*Emo · Pop-punk* – Michigan emo with twinkly guitars and shouted choruses
+
 1. [Equip Sunglasses](https://open.spotify.com/search/Hot%20Mulligan%20Equip%20Sunglasses)
 2. [BCKYRD](https://open.spotify.com/search/Hot%20Mulligan%20BCKYRD)
 3. [How Do You Know It's Not Armadillo Shells?](https://open.spotify.com/search/Hot%20Mulligan%20How%20Do%20You%20Know%20It%27s%20Not%20Armadillo%20Shells%3F)
@@ -580,6 +723,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 5. [End Eric Sparrow and the Life of Him](https://open.spotify.com/search/Hot%20Mulligan%20End%20Eric%20Sparrow%20and%20the%20Life%20of%20Him)
 
 ### Hot Milk
+
+*Pop-punk · Alternative rock* – Manchester pop-punk and alt rock
 
 1. [Breathing Underwater](https://open.spotify.com/search/Hot%20Milk%20Breathing%20Underwater)
 2. [Candy Coated Lie$](https://open.spotify.com/search/Hot%20Milk%20Candy%20Coated%20Lie%24)
@@ -589,6 +734,8 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Esther Graf
 
+*Rap · German-language* – German pop singer and rapper
+
 1. [Mama hat gesagt](https://open.spotify.com/search/Esther%20Graf%20Mama%20hat%20gesagt)
 2. [Mit dir schlafen](https://open.spotify.com/search/Esther%20Graf%20Mit%20dir%20schlafen)
 3. [Weck mich auf](https://open.spotify.com/search/Esther%20Graf%20Weck%20mich%20auf)
@@ -596,12 +743,16 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ### Villanelle
 
+*Alternative rock* – Young British grunge and britrock band
+
 1. [Hinge](https://open.spotify.com/search/Villanelle%20Hinge)
 2. [Measly Means](https://open.spotify.com/search/Villanelle%20Measly%20Means)
 3. [Placebo](https://open.spotify.com/search/Villanelle%20Placebo)
 4. [Some Chew Lip](https://open.spotify.com/search/Villanelle%20Some%20Chew%20Lip)
 
-### Blue Medusa – *new band of Alissa White-Gluz*
+### Blue Medusa
+
+*Alternative metal* – Alissa White-Gluz's new band, ex-Arch Enemy (new band of Alissa White-Gluz)
 
 1. [Checkmate](https://open.spotify.com/search/Blue%20Medusa%20Checkmate)
 2. [Flying Monkey](https://open.spotify.com/search/Blue%20Medusa%20Flying%20Monkey)
@@ -609,7 +760,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 
 ## Also announced (wave not confirmed)
 
-### Dayseeker – *in coverage, wave not confirmed*
+### Dayseeker
+
+*Post-hardcore* – Dreamy, melancholic post-hardcore (in coverage, wave not confirmed)
 
 1. [Without Me](https://open.spotify.com/search/Dayseeker%20Without%20Me)
 2. [Sleeptalk](https://open.spotify.com/search/Dayseeker%20Sleeptalk)
@@ -617,7 +770,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Dreamstate](https://open.spotify.com/search/Dayseeker%20Dreamstate)
 5. [Neon Grave](https://open.spotify.com/search/Dayseeker%20Neon%20Grave)
 
-### ASAVA – *in coverage, wave not confirmed*
+### ASAVA
+
+*Alternative metal* – Alternative and progressive metal (in coverage, wave not confirmed)
 
 1. [Confidence](https://open.spotify.com/search/ASAVA%20Confidence)
 2. [Acceptance](https://open.spotify.com/search/ASAVA%20Acceptance)
@@ -625,7 +780,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Rue](https://open.spotify.com/search/ASAVA%20Rue)
 5. [Saveme](https://open.spotify.com/search/ASAVA%20Saveme)
 
-### Cage Fight – *in coverage, wave not confirmed*
+### Cage Fight
+
+*Hardcore* – Hardcore crossed with metal (in coverage, wave not confirmed)
 
 1. [Hope Castrated](https://open.spotify.com/search/Cage%20Fight%20Hope%20Castrated)
 2. [Shine Don't Fade](https://open.spotify.com/search/Cage%20Fight%20Shine%20Don%27t%20Fade)
@@ -633,7 +790,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Un Bon Souvenir](https://open.spotify.com/search/Cage%20Fight%20Un%20Bon%20Souvenir)
 5. [Pick Your Fighter](https://open.spotify.com/search/Cage%20Fight%20Pick%20Your%20Fighter)
 
-### Ladrones – *in coverage, wave not confirmed*
+### Ladrones
+
+*Nu metal · Rap* – Mexican Spanish-language rap metal (in coverage, wave not confirmed)
 
 1. [Ay Ay Ay](https://open.spotify.com/search/Ladrones%20Ay%20Ay%20Ay)
 2. [Arriba La L](https://open.spotify.com/search/Ladrones%20Arriba%20La%20L)
@@ -641,7 +800,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Nadie Ve](https://open.spotify.com/search/Ladrones%20Nadie%20Ve)
 5. [Desvelado](https://open.spotify.com/search/Ladrones%20Desvelado)
 
-### Leap – *in coverage, wave not confirmed*
+### Leap
+
+*Alternative rock* – London alternative rock (in coverage, wave not confirmed)
 
 1. [Energies](https://open.spotify.com/search/Leap%20Energies)
 2. [Where the Silence Goes](https://open.spotify.com/search/Leap%20Where%20the%20Silence%20Goes)
@@ -649,7 +810,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Fistful of Money](https://open.spotify.com/search/Leap%20Fistful%20of%20Money)
 5. [Sinking Feeling](https://open.spotify.com/search/Leap%20Sinking%20Feeling)
 
-### Melrose Avenue – *in coverage, wave not confirmed*
+### Melrose Avenue
+
+*Metalcore* – Australian pop-metalcore (in coverage, wave not confirmed)
 
 1. [Suffering](https://open.spotify.com/search/Melrose%20Avenue%20Suffering)
 2. [Fool and The Beggar](https://open.spotify.com/search/Melrose%20Avenue%20Fool%20and%20The%20Beggar)
@@ -657,7 +820,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Enemy](https://open.spotify.com/search/Melrose%20Avenue%20Enemy)
 5. [Reflections](https://open.spotify.com/search/Melrose%20Avenue%20Reflections)
 
-### Slomosa – *in coverage, wave not confirmed*
+### Slomosa
+
+*Stoner rock* – Norwegian desert and stoner rock (in coverage, wave not confirmed)
 
 1. [Horses](https://open.spotify.com/search/Slomosa%20Horses)
 2. [Cabin Fever](https://open.spotify.com/search/Slomosa%20Cabin%20Fever)
@@ -665,7 +830,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Battling Guns](https://open.spotify.com/search/Slomosa%20Battling%20Guns)
 5. [Red Thundra](https://open.spotify.com/search/Slomosa%20Red%20Thundra)
 
-### Solence – *in coverage, wave not confirmed*
+### Solence
+
+*Alternative rock · Electronic* – Swedish rock with electronic and pop hooks (in coverage, wave not confirmed)
 
 1. [Good F**King Music](https://open.spotify.com/search/Solence%20Good%20F%2A%2AKing%20Music)
 2. [Where Were You..?](https://open.spotify.com/search/Solence%20Where%20Were%20You..%3F)
@@ -673,7 +840,9 @@ Songs are listed best-known first. For the smaller and newer bands the order is 
 4. [Deafening](https://open.spotify.com/search/Solence%20Deafening)
 5. [Rain Down](https://open.spotify.com/search/Solence%20Rain%20Down)
 
-### THEDARK.FM – *in coverage, wave not confirmed*
+### THEDARK.FM
+
+*Alternative metal* – Los Angeles heavy alt-rock (in coverage, wave not confirmed)
 
 1. [Chemicals](https://open.spotify.com/search/THEDARK.FM%20Chemicals)
 2. [Slip Away](https://open.spotify.com/search/THEDARK.FM%20Slip%20Away)

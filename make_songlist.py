@@ -3,6 +3,7 @@
 
 import csv
 import os
+import re
 import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -49,11 +50,24 @@ def main():
         "among the band's most-streamed songs, but that the crowd will know when they play them. Newer bands have "
         "no fan favourites yet, because their catalogue is still small.",
     ]
+    def anchor(band):
+        return "#" + re.sub(r"[^a-z0-9 _-]", "", band.lower()).replace(" ", "-")
+
+    tags = {}
+    for r in lineup:
+        for t in r["genres"].split("; "):
+            tags.setdefault(t, []).append(r["band"])
+    out += ["", "## Bands by genre", "",
+            "Bands can have more than one tag. Tap a band to jump to its songs.", ""]
+    for t in sorted(tags, key=lambda t: (-len(tags[t]), t)):
+        out.append(f"- **{t}** ({len(tags[t])}): " + ", ".join(f"[{b}]({anchor(b)})" for b in tags[t]))
+
     for title, test in groups:
         out += ["", f"## {title}"]
         for r in filter(test, lineup):
-            note = f" – *{r['note']}*" if r["note"] else ""
-            out += ["", f"### {r['band']}{note}", ""]
+            note = f" ({r['note']})" if r["note"] else ""
+            genres = " · ".join(r["genres"].split("; "))
+            out += ["", f"### {r['band']}", "", f"*{genres}* – {r['style']}{note}", ""]
             for i, s in enumerate(songs.get(r["band"], []), 1):
                 out.append(f"{i}. {link(r['band'], s)}")
             if r["band"] in deep:
